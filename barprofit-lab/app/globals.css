@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #5E2BFF;
+  --secondary: #14B8A6;
+  --dark: #0B1020;
+  --light: #F7F7FB;
+}
+
+body { background: var(--light); }
